@@ -1,6 +1,6 @@
 <div align="center">
  
-<img src="https://capsule-render.vercel.app/api?type=waving&color=ffb6c1,ffc8dd,ffafcc,cdb4db&height=200&section=header&text=Vanessa%20Bastidas&fontSize=50&fontColor=fff&fontAlignY=38&desc=✿%20welcome%20to%20my%20profile%20✿&descSize=16&descAlignY=58&animation=fadeIn" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=ffb6c1,ffc8dd,ffafcc,cdb4db&height=200&section=header&text=Vanessa%20Bastidas&fontSize=50&fontColor=ff85a2&fontAlignY=38&desc=✿%20welcome%20to%20my%20profile%20✿&descSize=16&descAlignY=58&animation=fadeIn" />
  
 <br/>
  
