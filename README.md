@@ -105,6 +105,18 @@
 </div>
 
 <div align="center">
+
+### 🌸 vanessa's garden 🌸
+
+<a href="https://deluxe-figolla-7eb289.netlify.app" target="_blank">
+  <img src="https://img.shields.io/badge/🌸%20Play%20my%20garden%20game-FFB6C1?style=for-the-badge" />
+</a>
+
+*¡Visita mi jardín digital y planta flores!* 🌷
+
+</div>
+
+<div align="center">
  
 <img src="https://capsule-render.vercel.app/api?type=waving&color=ffb6c1,ffc8dd,ffafcc,cdb4db&height=100&section=footer&animation=fadeIn" />
  
