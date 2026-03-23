@@ -42,17 +42,22 @@
 ![Git](https://img.shields.io/badge/Git-FFB6C1?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-FFC8DD?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-FFAFCC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+
+<img align="center" src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExMzZwZHM4bTNoNjd3cmx5NDI5a3VnODNlN2VqYmlvNG8xdG93N2RsaSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/5xRW2cUKfcyQg/giphy.gif" />
  
 </div>
  
 ---
+
  
 <div align="center">
  
 ### 🌺 featured projects 🌺
  
 </div>
- 
+
+<div align="center">
+
 > 🚧 *My projects are growing just like me — check back soon!* 🌱
  
 | 🌸 Project | 📝 Description | 🛠️ Tech |
@@ -61,8 +66,9 @@
 | Coming soon... | ✨ stay tuned | 💻 |
  
 *Feel free to explore my repositories below!* 👇
- 
+
 ---
+ </div>
  
 <div align="center">
  
